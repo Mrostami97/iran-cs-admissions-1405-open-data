@@ -1,38 +1,38 @@
-﻿{
-    "description":  "Open, structured, zero-PII CSV dataset compiled by Konkur Computer (https://kunkurcomputer.ir) covering 685 official Iranian Master\u0027s admission codes (6,890 seats) across Computer Engineering (1277), IT (1276), and Computer Science (1209), plus aggregate p25/median/p75 admission ranks across 28 flagship university programs from 1,982 verified scorecards (1400-1405). Interactive finder: https://kunkurcomputer.ir/programs — Scorecards hub: https://kunkurcomputer.ir/report-cards",
-    "upload_type":  "dataset",
-    "related_identifiers":  [
-                                {
-                                    "scheme":  "url",
-                                    "relation":  "isSupplementTo",
-                                    "identifier":  "https://kunkurcomputer.ir/programs"
-                                },
-                                {
-                                    "scheme":  "url",
-                                    "relation":  "isSupplementTo",
-                                    "identifier":  "https://kunkurcomputer.ir/report-cards"
-                                },
-                                {
-                                    "scheme":  "url",
-                                    "relation":  "isReferencedBy",
-                                    "identifier":  "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering"
-                                }
-                            ],
-    "creators":  [
-                     {
-                         "affiliation":  "Konkur Computer (kunkurcomputer.ir)",
-                         "name":  "Rostami, Mohammad"
-                     }
-                 ],
-    "keywords":  [
-                     "Iran",
-                     "Konkur",
-                     "Computer Engineering",
-                     "Open Data",
-                     "Higher Education",
-                     "Admission Capacities",
-                     "Persian"
-                 ],
-    "title":  "Iran Master\u0027s CS, CE \u0026 IT Official Admission Capacities (685 Codes, 6,890 Seats) \u0026 28 University Rank Medians Dataset (1405 / 2026)",
-    "license":  "cc-by-4.0"
+{
+  "title": "Iran Master's CS, CE & IT Official Admission Capacities (685 Codes, 6,890 Seats) & 28 University Rank Medians Dataset (1405)",
+  "upload_type": "dataset",
+  "description": "<p>Open, structured, zero-PII CSV dataset compiled by <a href=\"https://kunkurcomputer.ir\">Konkur Computer (kunkurcomputer.ir)</a> covering 685 official Iranian Master's admission codes (6,890 seats) across Computer Engineering (1277), IT (1276), and Computer Science (1209), plus aggregate p25/median/p75 admission ranks across 28 flagship university programs from 1,982 verified scorecards (1400–1405).</p><ul><li>Interactive 685-Program Finder: <a href=\"https://kunkurcomputer.ir/programs\">https://kunkurcomputer.ir/programs</a></li><li>1,982 Verified Scorecards Hub (1400–1405): <a href=\"https://kunkurcomputer.ir/report-cards\">https://kunkurcomputer.ir/report-cards</a></li><li>Free 1406 Rank Estimator: <a href=\"https://kunkurcomputer.ir/rank-calculator/master-computer-engineering\">https://kunkurcomputer.ir/rank-calculator/master-computer-engineering</a></li><li>6-Track Admission Comparison Guide: <a href=\"https://kunkurcomputer.ir/guides/master-computer-period-types-comparison-1406\">https://kunkurcomputer.ir/guides/master-computer-period-types-comparison-1406</a></li></ul>",
+  "creators": [
+    {
+      "name": "Rostami, Mohammad",
+      "affiliation": "Konkur Computer (kunkurcomputer.ir)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "iran",
+    "konkur",
+    "computer engineering",
+    "open data",
+    "higher education",
+    "admission capacities",
+    "persian"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kunkurcomputer.ir/programs",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://kunkurcomputer.ir/report-cards",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://kunkurcomputer.ir/rank-calculator/master-computer-engineering",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
 }
