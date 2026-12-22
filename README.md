@@ -3,19 +3,24 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Interactive Explorer](https://img.shields.io/badge/Live_Program_Finder-kunkurcomputer.ir-0f766e.svg)](https://kunkurcomputer.ir/programs)
 
-Open, structured, zero-PII CSV datasets compiled by **[Konkur Computer (kunkurcomputer.ir)](https://kunkurcomputer.ir)** from the official Iranian Sanjesh Master's selection booklet (1405 cycle) and **1,982 verified admission scorecards (1400–1405)**:
+Open, structured, zero-PII CSV datasets compiled by **[کنکور ارشد کامپیوتر ۱۴۰۶ — kunkurcomputer.ir](https://kunkurcomputer.ir/)** from the official Iranian Sanjesh Master's selection booklet (1405 cycle) and **1,982 verified admission scorecards (1400–1405)**:
 
 - **685 official selection codes** & **6,890 total seats** across Computer Engineering (`1277`), Information Technology (`1276`), and Computer Science (`1209`).
 - **28 top university-program median & quartile admission ranks** (Sharif, Tehran, Amirkabir, IUST, Beheshti, TMU, Ferdowsi, IUT, Kharazmi, Alzahra).
 
 ## Interactive Tools & Full Guides on kunkurcomputer.ir
 
+- **Main Hub (کنکور ارشد کامپیوتر ۱۴۰۶ — 11 Subjects, 8,123 Questions & 13 Free Tools):** https://kunkurcomputer.ir/
+- **Curated University Profiles & Head-to-Head Comparisons (Sharif, Tehran, AUT, IUST, SBU, Provincial, Azad):** https://kunkurcomputer.ir/universities
 - **Interactive 685-Program & Capacity Finder:** https://kunkurcomputer.ir/programs
 - **1,982 Verified Scorecards Hub (1400–1405):** https://kunkurcomputer.ir/report-cards
 - **Free 1406 Rank Estimator (1-2-4 Weights):** https://kunkurcomputer.ir/rank-calculator/master-computer-engineering
+- **20% GPA Impact & Approximate 1-2-4 Taraz Simulator:** https://kunkurcomputer.ir/gpa-calculator
+- **1406 Interactive Study Planner & Live Countdown (PDF):** https://kunkurcomputer.ir/study-planner
+- **Printable Single-Page A4 1406 Exam Map Poster:** https://kunkurcomputer.ir/poster-1406
 - **Period Comparison (Daily, Night, Pardis, Nonprofit, Virtual, Azad):** https://kunkurcomputer.ir/guides/master-computer-period-types-comparison-1406
 - **Top Non-Profit Universities (2,969 Seats):** https://kunkurcomputer.ir/guides/master-computer-top-nonprofit-universities-1406
-- **Complete 1406 Master Computer Guide:** https://kunkurcomputer.ir/guides/master-computer-engineering-1406
+- **Set 1277 Detailed Guide:** https://kunkurcomputer.ir/guides/master-computer-engineering-1406
 - **Interactive GitHub Pages Summary:** https://mrostami97.github.io/iran-cs-admissions-1405-open-data/
 
 ## Files Included
