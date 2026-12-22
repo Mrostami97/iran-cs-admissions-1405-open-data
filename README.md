@@ -10,7 +10,9 @@ Open, structured, zero-PII CSV datasets compiled by **[کنکور ارشد کا�
 
 ## Interactive Tools & Full Guides on kunkurcomputer.ir
 
-- **Main Hub (کنکور ارشد کامپیوتر ۱۴۰۶ — 11 Subjects, 8,123 Questions & 13 Free Tools):** https://kunkurcomputer.ir/
+- **Main Hub (کنکور ارشد کامپیوتر ۱۴۰۶ — 11 Subjects, 8,123 Questions & 14 Free Tools):** https://kunkurcomputer.ir/
+- **Zero-Login 1406 Selection Simulator (Safe / Target / Reach + PDF Shortlist):** https://kunkurcomputer.ir/selection-simulator
+- **Exact Admission Ranks for Sharif, Tehran & Amirkabir (15 Tracks Table):** https://kunkurcomputer.ir/guides/master-computer-rank-needed-for-sharif-tehran-amirkabir-1406
 - **Curated University Profiles & Head-to-Head Comparisons (Sharif, Tehran, AUT, IUST, SBU, Provincial, Azad):** https://kunkurcomputer.ir/universities
 - **Interactive 685-Program & Capacity Finder:** https://kunkurcomputer.ir/programs
 - **1,982 Verified Scorecards Hub (1400–1405):** https://kunkurcomputer.ir/report-cards
