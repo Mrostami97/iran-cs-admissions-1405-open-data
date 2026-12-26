@@ -64,3 +64,13 @@ Open, structured, zero-PII CSV datasets compiled by **[کنکور ارشد کا�
   note   = {Companion scorecard hub: https://kunkurcomputer.ir/report-cards}
 }
 ```
+
+## Companion 1406 University Selection, Tuition & MSc Life Guides
+
+- [Interactive Selection Simulator (Safe / Realistic / Optimistic)](https://kunkurcomputer.ir/selection-simulator) · [University Hub (31 Comparisons)](https://kunkurcomputer.ir/universities)
+- [1406 Night, Pardis, Nonprofit & Azad Tuition Fees Table](https://kunkurcomputer.ir/guides/master-computer-tuition-fees-1406-night-pardis-azad)
+- [Tehran MSc Dormitories, Welfare Loans & Living Costs (1406)](https://kunkurcomputer.ir/guides/master-computer-dormitory-scholarship-and-living-costs-tehran-1406)
+- [Working While Studying MSc: Class Schedules & Attendance Rules](https://kunkurcomputer.ir/guides/master-computer-working-while-studying-and-class-schedules-1406)
+- [Changing Orientation, Transfer & Guest Semester Regulations (1406)](https://kunkurcomputer.ir/guides/master-computer-changing-orientation-and-transfer-rules-1406)
+- [Best Iranian Universities for CS Apply & PhD Abroad (1,136 Real Decisions)](https://kunkurcomputer.ir/guides/master-computer-universities-apply-and-phd-abroad-ranking)
+- [Free-First Philosophy: Try 8,123 Questions & Tools Free, Upgrade at Minimal Cost](https://kunkurcomputer.ir/products)
