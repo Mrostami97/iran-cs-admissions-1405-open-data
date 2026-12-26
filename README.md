@@ -23,6 +23,12 @@ Open, structured, zero-PII CSV datasets compiled by **[کنکور ارشد کا�
 - **Period Comparison (Daily, Night, Pardis, Nonprofit, Virtual, Azad):** https://kunkurcomputer.ir/guides/master-computer-period-types-comparison-1406
 - **Top Non-Profit Universities (2,969 Seats):** https://kunkurcomputer.ir/guides/master-computer-top-nonprofit-universities-1406
 - **Set 1277 Detailed Guide:** https://kunkurcomputer.ir/guides/master-computer-engineering-1406
+- **Official 1406 Subjects & 1-2-4 Coefficients Guide:** https://kunkurcomputer.ir/guides/master-computer-engineering-subjects-1406
+- **Official 1406 References & Textbooks Matrix:** https://kunkurcomputer.ir/articles/master-computer-references-1406
+- **137 High-Frequency Syllabus Topics Hub (8,199 Questions):** https://kunkurcomputer.ir/topics
+- **Anonymized Iran CS Apply Hub (1,136 Decisions, 50 Universities):** https://kunkurcomputer.ir/apply ([Open Dataset Repo](https://github.com/Mrostami97/iran-cs-apply-1136-open-data))
+- **75-Min Michigan Tech PhD Apply & AI Seminar + Student Evidence:** https://kunkurcomputer.ir/evidence#bahmani-michigan-tech
+- **CERN Zenodo v1.3.0 DOI (Budget + 137 Topics + Apply):** https://zenodo.org/records/25643550
 - **Interactive GitHub Pages Summary:** https://mrostami97.github.io/iran-cs-admissions-1405-open-data/
 
 ## Files Included
